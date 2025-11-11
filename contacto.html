@@ -1,0 +1,274 @@
+<!DOCTYPE html> 
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto - Delicias Colombianas</title>
+    <link rel="icon" href="logo.png" type="image/png+xml" />
+    <!-- CDN Fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/contacto.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container header-expand">
+        <div class="container-logo">
+          <img src="images/logo.png" alt="Logo" />
+          <span>Delicias Colombianas</span>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="acerca.html">Acerca</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <a href="index.html#reserva" class="btn btn-primary">
+          Reserva una mesa
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+        <button class="btn-toggle">
+          <i class="fa-solid fa-bars active"></i>
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="menu-responsive">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="acerca.html">Acerca</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="contacto.html" class="active">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO SECTION CONTACTO -->
+    <section class="hero-contacto">
+      <div class="container">
+        <div class="content">
+          <span class="badge">Contáctanos</span>
+          <h1>Estamos aquí para <span>servirte</span></h1>
+          <p>
+            ¿Tienes alguna pregunta, sugerencia o quieres hacer una reserva especial? 
+            Nos encantaría escucharte. Contáctanos y te responderemos lo más pronto posible.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFORMACIÓN DE CONTACTO -->
+    <section class="background-dark-1 section-info-contacto">
+      <div class="container">
+        <div class="content">
+          <span class="badge">Información de Contacto</span>
+          <h2 class="title">Múltiples formas de <span>conectar</span> con nosotros</h2>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <div class="icon-container"><i class="fa-solid fa-location-dot"></i></div>
+              <h3>Nuestra Ubicación</h3>
+              <p>Cr 40 n9-72, Sincelejo, Colombia</p>
+              <p>Barrio Centro, cerca al parque principal</p>
+            </div>
+
+            <div class="info-card">
+              <div class="icon-container"><i class="fa-solid fa-phone"></i></div>
+              <h3>Teléfono</h3>
+              <p>+57 305-366-51-62</p>
+              <p>Disponible de Lunes a Sábado</p>
+            </div>
+
+            <div class="info-card">
+              <div class="icon-container"><i class="fa-solid fa-envelope"></i></div>
+              <h3>Correo Electrónico</h3>
+              <p>info@deliciascolombianas.com</p>
+              <p>reservas@deliciascolombianas.com</p>
+            </div>
+
+            <div class="info-card">
+              <div class="icon-container"><i class="fa-solid fa-clock"></i></div>
+              <h3>Horarios de Atención</h3>
+              <p>Lunes a Jueves: 10:00 AM - 09:00 PM</p>
+              <p>Viernes y Sábados: 09:00 AM - 10:00 PM</p>
+              <p>Domingos y Festivos: Cerrado</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO -->
+    <section class="background-dark-2 section-formulario-contacto">
+      <div class="container">
+        <div class="form-container">
+          <div class="form-info">
+            <span class="badge">Escríbenos</span>
+            <h2 class="title">Envíanos un <span>mensaje</span></h2>
+            <p>
+              Completa el siguiente formulario y nos pondremos en contacto 
+              contigo en las próximas 24 horas. Tu opinión y sugerencias 
+              son muy importantes para nosotros.
+            </p>
+
+            <div class="contact-features">
+              <div class="feature">
+                <i class="fa-solid fa-reply"></i>
+                <span>Respuesta rápida en 24 horas</span>
+              </div>
+              <div class="feature">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Información 100% segura</span>
+              </div>
+              <div class="feature">
+                <i class="fa-solid fa-user-check"></i>
+                <span>Atención personalizada</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 🔽 FORMULARIO QUE ENVÍA A WHATSAPP -->
+          <form class="contact-form" action="guardar_contacto.php" method="POST">
+            <div class="row">
+              <div class="group-form">
+                <label for="nombre">Nombre Completo *</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Carlos Pérez" />
+              </div>
+              <div class="group-form">
+                <label for="email">Correo Electrónico *</label>
+                <input type="email" id="email" name="email" required placeholder="Ej: juan@gmail.com" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="group-form">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="Ej: +57 300 123 4567" />
+              </div>
+              <div class="group-form">
+                <label for="asunto">Asunto *</label>
+                <select name="asunto" id="asunto" required>
+                  <option value="" disabled selected>Selecciona el motivo de tu mensaje</option>
+                  <option value="reserva">Reserva especial</option>
+                  <option value="informacion">Solicitud de información</option>
+                  <option value="sugerencia">Sugerencia</option>
+                  <option value="queja">Queja o reclamo</option>
+                  <option value="felicitacion">Felicitaciones</option>
+                  <option value="evento">Eventos privados</option>
+                  <option value="trabajo">Oportunidades de trabajo</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="group-form">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" rows="6" required placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+            </div>
+
+            <div class="group-form checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="acepto" name="acepto" required>
+                <span class="checkmark"></span>
+                Acepto el tratamiento de mis datos personales según la 
+                <a href="#" target="_blank">política de privacidad</a>
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Enviar Mensaje
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- REDES SOCIALES -->
+    <section class="background-dark-1 section-redes-sociales">
+      <div class="container">
+        <div class="content">
+          <span class="badge">Síguenos</span>
+          <h2 class="title">Mantente conectado en nuestras <span>redes sociales</span></h2>
+          <p>
+            Síguenos en nuestras redes sociales para estar al día con nuestras 
+            ofertas especiales, eventos y las últimas novedades de Delicias Colombianas.
+          </p>
+
+          <div class="social-networks">
+            <a href="https://facebook.com/DeliciasColombianas" target="_blank" class="social-card facebook">
+              <i class="fa-brands fa-facebook"></i>
+              <div class="social-info">
+                <h3>Facebook</h3>
+                <p>Síguenos para ver fotos de nuestros platos y promociones especiales</p>
+              </div>
+            </a>
+
+            <a href="https://instagram.com/DeliciasColombianas" target="_blank" class="social-card instagram">
+              <i class="fa-brands fa-instagram"></i>
+              <div class="social-info">
+                <h3>Instagram</h3>
+                <p>Descubre el detrás de cámaras de nuestra cocina y eventos</p>
+              </div>
+            </a>
+
+            <a href="https://x.com/DeliciasCol" target="_blank" class="social-card twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+              <div class="social-info">
+                <h3>Twitter</h3>
+                <p>Mantente informado sobre horarios especiales y noticias</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="background-dark-1">
+      <div class="container">
+        <div class="content">
+          <div class="container-logo">
+            <img src="images/logo.png" alt="Logo" />
+            <span>Delicias Colombianas</span>
+          </div>
+
+          <ul>
+            <li><i class="fa-solid fa-location-dot"></i><span> Cr 40 n9-72, Sincelejo, Colombia</span></li>
+            <li><i class="fa-solid fa-phone"></i><span>+57 305-366-51-62</span></li>
+          </ul>
+        </div>
+
+        <div class="container-social-copyright">
+          <ul>
+            <li><a href="https://facebook.com/DeliciasColombianas" target="_blank"><i class="fa-brands fa-facebook"></i></a></li>
+            <li><a href="https://x.com/DeliciasCol" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href="https://instagram.com/DeliciasColombianas" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+          </ul>
+
+          <p>&copy; 2025 Delicias Colombianas. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/partials.js"></script>
+
+  </body>
+</html>

@@ -1,0 +1,716 @@
+<!DOCTYPE html> 
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0"
+		/>
+		<title>Nuestro Menú - Delicias Colombianas</title>
+		<link rel="icon" href="logo.png" type="image/png+xml" />
+		<!-- CDN Fontawesome -->
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+			integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+			crossorigin="anonymous"
+			referrerpolicy="no-referrer"
+		/>
+		<link rel="stylesheet" href="css/global.css" />
+		<link rel="stylesheet" href="css/header.css" />
+		<link rel="stylesheet" href="css/menu.css" />
+		<link rel="stylesheet" href="css/footer.css" />
+		<link rel="stylesheet" href="css/modal-styles.css" />
+	</head>
+	<body>
+		<header>
+			<div class="container header-expand">
+				<div class="container-logo">
+					<img src="images/logo.png" alt="Logo" />
+					<span>Delicias Colombianas</span>
+				</div>
+		</section>
+
+		
+		<script src="js/partials.js"></script>
+		<script src="js/menu.js"></script>
+	</body>
+</html>
+
+				<nav>
+					<ul>
+						<li><a href="index.html">Inicio</a></li>
+						<li><a href="acerca.html">Acerca</a></li>
+						<li><a href="servicios.html">Servicios</a></li>
+						<li><a href="menu.html" class="active">Menú</a></li>
+						<li><a href="contacto.html">Contacto</a></li>
+					</ul>
+				</nav>
+
+				<a href="index.html#reserva" class="btn btn-primary">
+					Reserva una mesa
+					<i class="fa-solid fa-arrow-right"></i>
+				</a>
+
+				<button class="btn-toggle">
+					<i class="fa-solid fa-bars active"></i>
+					<i class="fa-solid fa-xmark"></i>
+				</button>
+
+				<div class="menu-responsive">
+					<ul>
+						<li><a href="index.html">Inicio</a></li>
+						<li><a href="acerca.html">Acerca</a></li>
+						<li><a href="servicios.html">Servicios</a></li>
+						<li><a href="menu.html" class="active">Menú</a></li>
+						<li><a href="contacto.html">Contacto</a></li>
+					</ul>
+				</div>
+			</div>
+		</header>
+
+		<!-- HERO SECTION MENU -->
+		<section class="hero-menu">
+			<div class="container">
+				<div class="content">
+					<span class="badge">Nuestro Menú</span>
+					<h1>
+						Una <span>sinfonía</span> de sabores costeños colombianos
+					</h1>
+					<p>
+						Descubre nuestra selección cuidadosamente curada de platos tradicionales, 
+						cada uno preparado con ingredientes frescos y el amor de nuestras recetas familiares.
+					</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- PLATO DESTACADO -->
+		<section class="background-dark-1 section-plato-destacado">
+			<div class="container">
+				<div class="plato-hero">
+					<div class="image-container">
+						<img src="images/home/pescado_transparent.jpeg" alt="Pescado Especial" />
+						<div class="precio-badge">
+							<span>$32.000</span>
+							<p>Plato Especial</p>
+						</div>
+					</div>
+					<div class="info-container">
+						<span class="badge">Especialidad de la Casa</span>
+						<h2 class="title">
+							<span>Pescado Frito</span> con Arroz de Coco
+						</h2>
+						<p class="description">
+							Nuestro plato insignia: pescado fresco del día, marinado con especias 
+							costeñas y frito a la perfección, acompañado de arroz de coco cremoso, 
+							patacón crujiente y ensalada fresca del huerto.
+						</p>
+						<div class="ingredientes">
+							<h3>Incluye:</h3>
+							<div class="ingredientes-list">
+								<span><i class="fa-solid fa-fish"></i> Pescado fresco del día</span>
+								<span><i class="fa-solid fa-seedling"></i> Arroz de coco casero</span>
+								<span><i class="fa-solid fa-leaf"></i> Patacón dorado</span>
+								<span><i class="fa-solid fa-carrot"></i> Ensalada fresca</span>
+							</div>
+						</div>
+						<div class="ratings">
+							<div class="stars">
+								<i class="fa-solid fa-star"></i>
+								<i class="fa-solid fa-star"></i>
+								<i class="fa-solid fa-star"></i>
+								<i class="fa-solid fa-star"></i>
+								<i class="fa-solid fa-star"></i>
+							</div>
+							<span>Calificación: 4.9/5 (127 reseñas)</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- MENU TABS -->
+		<section class="background-dark-2 section-menu-tabs">
+			<div class="container">
+				<div class="content">
+					<span class="badge">Explora Nuestro Menú</span>
+					<h2 class="title">
+						Sabores auténticos que <span>despiertan los sentidos</span>
+					</h2>
+
+					<div class="menu-navigation">
+						<button class="menu-tab active" data-category="aperitivos">
+							<i class="fa-solid fa-utensils"></i>
+							<span>Aperitivos</span>
+						</button>
+						<button class="menu-tab" data-category="principales">
+							<i class="fa-solid fa-drumstick-bite"></i>
+							<span>Platos Principales</span>
+						</button>
+						<button class="menu-tab" data-category="acompañamientos">
+							<i class="fa-solid fa-bowl-food"></i>
+							<span>Acompañamientos</span>
+						</button>
+						<button class="menu-tab" data-category="bebidas">
+							<i class="fa-solid fa-glass-water"></i>
+							<span>Bebidas</span>
+						</button>
+					</div>
+
+					<!-- APERITIVOS -->
+					<div class="menu-category active" data-category="aperitivos">
+						<div class="menu-grid">
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/ceviche.jpeg" alt="Ceviche" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Ceviche Costeño</h3>
+										<span class="price">$16.000</span>
+									</div>
+									<p>Pescado fresco marinado en limón con cebolla, cilantro y ají dulce</p>
+									<div class="item-tags">
+										<span class="tag">Fresco</span>
+										<span class="tag">Tradicional</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Receta de Langostinos al Ajillo Tradicional - Paulina Cocina.jpeg" alt="Langostinos" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Langostinos al Ajillo</h3>
+										<span class="price">$26.000</span>
+									</div>
+									<p>Langostinos frescos salteados en aceite de oliva, ajo y perejil</p>
+									<div class="item-tags">
+										<span class="tag">Premium</span>
+										<span class="tag">Mariscos</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/empanadas.jpeg" alt="Empanadas" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Empanadas Costeñas</h3>
+										<span class="price">$12.000</span>
+									</div>
+									<p>Tradicionales empanadas rellenas de pollo, carne o queso</p>
+									<div class="item-tags">
+										<span class="tag">Clásico</span>
+										<span class="tag">Casero</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/bolitas de queso.jpeg" alt="Bolitas de Queso" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Bolitas de Queso</h3>
+										<span class="price">$14.000</span>
+									</div>
+									<p>Deliciosas bolitas de queso costeño doradas y crujientes</p>
+									<div class="item-tags">
+										<span class="tag">Popular</span>
+										<span class="tag">Vegetariano</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/salpicon de mariscos.jpeg" alt="Salpicón de Mariscos" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Salpicón de Mariscos</h3>
+										<span class="price">$18.000</span>
+									</div>
+									<p>Mezcla fresca de mariscos con vegetales y salsa rosada</p>
+									<div class="item-tags">
+										<span class="tag">Ligero</span>
+										<span class="tag">Saludable</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/deliciosa arepa rellena de chorizos y algo más ❤️.jpeg" alt="Suero Costeño" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Suero Costeño con Arepa</h3>
+										<span class="price">$20.000</span>
+									</div>
+									<p>Auténtico suero costeño acompañado de arepa de huevo</p>
+									<div class="item-tags">
+										<span class="tag">Auténtico</span>
+										<span class="tag">Regional</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- PLATOS PRINCIPALES -->
+					<div class="menu-category" data-category="principales">
+						<div class="menu-grid">
+							<div class="menu-item featured">
+								<div class="item-image">
+									<img src="images/home/Tilapia Sellada a la Perfección_ Suave, Jugosa y….jpeg" alt="Tilapia" />
+									<div class="featured-badge">Especialidad</div>
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Tilapia a la Plancha</h3>
+										<span class="price">$22.000</span>
+									</div>
+									<p>Tilapia fresca a la plancha con vegetales salteados y arroz con coco</p>
+									<div class="item-tags">
+										<span class="tag">Saludable</span>
+										<span class="tag">Bajo en grasa</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Descubra os Ingredientes Chave Para Rabo De Toro.jpeg" alt="Guiso de Cola" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Guiso de Cola</h3>
+										<span class="price">$30.000</span>
+									</div>
+									<p>Tradicional guiso de cola de res con yuca y plátano verde</p>
+									<div class="item-tags">
+										<span class="tag">Tradicional</span>
+										<span class="tag">Abundante</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Pescado Frito En Freidora De Aire_ ¡5 Pasos Irresistibles!.jpeg" alt="Bagre Frito" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Bagre Frito</h3>
+										<span class="price">$28.000</span>
+									</div>
+									<p>Bagre del río frito con patacón, yuca y ensalada fresca</p>
+									<div class="item-tags">
+										<span class="tag">Crujiente</span>
+										<span class="tag">Del río</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/_¡Esta cazuela de mariscos es una delicia que….jpeg" alt="Cazuela de Mariscos" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Cazuela de Mariscos</h3>
+										<span class="price">$24.000</span>
+									</div>
+									<p>Exquisita cazuela con camarones, langostinos y pulpo en salsa criolla</p>
+									<div class="item-tags">
+										<span class="tag">Mariscos</span>
+										<span class="tag">Cremosa</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Pargo Rojo al Sartén.jpeg" alt="Pargo Rojo" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Pargo Rojo al Horno</h3>
+										<span class="price">$32.000</span>
+									</div>
+									<p>Pargo rojo fresco al horno con arroz de coco y ensalada</p>
+									<div class="item-tags">
+										<span class="tag">Premium</span>
+										<span class="tag">Al horno</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Segredos para um Churrasco  Perfeito.jpeg" alt="Churrasco" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Churrasco Costeño</h3>
+										<span class="price">$35.000</span>
+									</div>
+									<p>Jugoso churrasco a la parrilla con chimichurri y papas criollas</p>
+									<div class="item-tags">
+										<span class="tag">A la parrilla</span>
+										<span class="tag">Jugoso</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- ACOMPAÑAMIENTOS -->
+					<div class="menu-category" data-category="acompañamientos">
+						<div class="menu-grid">
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Kebbeh b Joz.jpeg" alt="Kibbeh" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Kibbeh Costeño</h3>
+										<span class="price">$10.000</span>
+									</div>
+									<p>Tradicional kibbeh con influencia árabe adaptado al paladar costeño</p>
+									<div class="item-tags">
+										<span class="tag">Árabe</span>
+										<span class="tag">Fusión</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Plantain Tostones – Crispy, Salty & Irresistible - Melissa Recipes.jpeg" alt="Tostones" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Tostones con Suero</h3>
+										<span class="price">$20.000</span>
+									</div>
+									<p>Crujientes tostones acompañados de suero costeño y hogao</p>
+									<div class="item-tags">
+										<span class="tag">Crujiente</span>
+										<span class="tag">Tradicional</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/bollo de yuca.jpeg" alt="Bollo de Yuca" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Bollo de Yuca</h3>
+										<span class="price">$12.000</span>
+									</div>
+									<p>Auténtico bollo de yuca envuelto en hoja de bijao</p>
+									<div class="item-tags">
+										<span class="tag">Casero</span>
+										<span class="tag">Ancestral</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Cayeye.jpeg" alt="Cayeye" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Cayeye con Huevo</h3>
+										<span class="price">$8.000</span>
+									</div>
+									<p>Plátano verde majado con huevo frito y cebollitas encurtidas</p>
+									<div class="item-tags">
+										<span class="tag">Desayuno</span>
+										<span class="tag">Energético</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/sancocho.jpeg" alt="Sancocho" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Sancocho de Gallina</h3>
+										<span class="price">$9.000</span>
+									</div>
+									<p>Caldo nutritivo con gallina criolla y verduras frescas</p>
+									<div class="item-tags">
+										<span class="tag">Nutritivo</span>
+										<span class="tag">Casero</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Arroz con Coco or Colombian Rice with Coconut – Familia Kitchen.jpeg" alt="Arroz de Coco" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Arroz de Coco</h3>
+										<span class="price">$11.000</span>
+									</div>
+									<p>Cremoso arroz cocinado en leche de coco con pasas</p>
+									<div class="item-tags">
+										<span class="tag">Dulce</span>
+										<span class="tag">Cremoso</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- BEBIDAS -->
+					<div class="menu-category" data-category="bebidas">
+						<div class="menu-grid">
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Jugo de Tamarindo.jpeg" alt="Tamarindo" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Tamarindo Fresco</h3>
+										<span class="price">$15.000</span>
+									</div>
+									<p>Refrescante bebida de tamarindo natural con hielo y azúcar</p>
+									<div class="item-tags">
+										<span class="tag">Natural</span>
+										<span class="tag">Refrescante</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Jugo de corozo.jpeg" alt="Corozo" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Corozo en Leche</h3>
+										<span class="price">$18.000</span>
+									</div>
+									<p>Deliciosa bebida de corozo con leche condensada y canela</p>
+									<div class="item-tags">
+										<span class="tag">Cremosa</span>
+										<span class="tag">Típica</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Las chichas de Fiorpan 😋.jpeg" alt="Chicha" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Chicha de Maíz</h3>
+										<span class="price">$14.000</span>
+									</div>
+									<p>Tradicional chicha de maíz con panela y especias</p>
+									<div class="item-tags">
+										<span class="tag">Ancestral</span>
+										<span class="tag">Dulce</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Aguapanela o agua de panela_ la bebida colombiana….jpeg" alt="Agua de Panela" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Agua de Panela con Limón</h3>
+										<span class="price">$16.000</span>
+									</div>
+									<p>Energizante agua de panela con limón y hielo</p>
+									<div class="item-tags">
+										<span class="tag">Energizante</span>
+										<span class="tag">Saludable</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/café solo.jpeg" alt="Café" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Café Colombiano</h3>
+										<span class="price">$17.000</span>
+									</div>
+									<p>Aromático café 100% colombiano de la región cafetera</p>
+									<div class="item-tags">
+										<span class="tag">Premium</span>
+										<span class="tag">100% Colombiano</span>
+									</div>
+								</div>
+							</div>
+
+							<div class="menu-item">
+								<div class="item-image">
+									<img src="images/home/Mazamorra_ Traditional Paraguayan Recipe (Kaguyjy) - Camila Made.jpeg" alt="Mazamorra" />
+									<div class="item-overlay">
+										<button class="btn-view">Ver Detalles</button>
+									</div>
+								</div>
+								<div class="item-info">
+									<div class="item-header">
+										<h3>Mazamorra de Maíz</h3>
+										<span class="price">$12.000</span>
+									</div>
+									<p>Cremosa mazamorra de maíz con leche y canela en polvo</p>
+									<div class="item-tags">
+										<span class="tag">Postre</span>
+										<span class="tag">Caliente</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- INFORMACIÓN ADICIONAL -->
+		<section class="background-dark-1 section-info-adicional">
+			<div class="container">
+				<div class="info-grid">
+					<div class="info-card">
+						<i class="fa-solid fa-leaf"></i>
+						<h3>Ingredientes Frescos</h3>
+						<p>Trabajamos con proveedores locales para garantizar la máxima frescura</p>
+					</div>
+					<div class="info-card">
+						<i class="fa-solid fa-utensils"></i>
+						<h3>Preparación Artesanal</h3>
+						<p>Cada plato es preparado con técnicas tradicionales y amor por la cocina</p>
+					</div>
+					<div class="info-card">
+						<i class="fa-solid fa-clock"></i>
+						<h3>Servicio Rápido</h3>
+						<p>Tiempo promedio de preparación: 15-20 minutos</p>
+					</div>
+					<div class="info-card">
+						<i class="fa-solid fa-motorcycle"></i>
+						<h3>Domicilios</h3>
+						<p>Llevamos nuestros sabores hasta la comodidad de tu hogar</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CALL TO ACTION -->
+		<section class="background-dark-2 section-cta-menu">
+			<div class="container">
+				<div class="cta-content">
+					<span class="badge">¿Listo para disfrutar?</span>
+					<h2 class="title">
+						Ven y <span>experimenta</span> estos sabores únicos
+					</h2>
+					<p>
+						Reserva tu mesa ahora y vive una experiencia gastronómica inolvidable 
+						en el corazón de Sincelejo. Nuestros chefs están listos para sorprenderte.
+					</p>
+					<div class="cta-buttons">
+						<a href="index.html#reserva" class="btn btn-primary">
+					Reserva una mesa
+					<i class="fa-solid fa-arrow-right"></i>
+				</a>
+						<a href="contacto.html" class="btn btn-secondary">
+							Hacer Pedido
+							<i class="fa-solid fa-phone"></i>
+						</a>
+					</div>
+				</div>
+			</div>
